@@ -1,0 +1,17 @@
+-> Backend
+{ To create all the files} ... mkdir controller routes utlis middleware model
+-> npm install
+->JWT SCREAT key [node -e "console.log(require('crypto').randomBytes(64).toString('hex'))"]
+->MONGODB Atlas la poitu MONGO_URI create pannanu
+->For the Gemini AI key 
+  .go to the gemini ai studio .. get the api and copy that
+->Config = to check the mongodb is connected or not we can use this file
+->Middleware
+notFound middleware oda purpose = Wrong URL-a handle panna.
+
+Example:
+
+/api/users   ✅ Exists
+/api/abc     ❌ Doesn't exist
+define user in model,write the middleware for the user and then controller 
+after that routes. next connect this all to the server.js file
